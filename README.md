@@ -4,35 +4,40 @@ Female Gender Paper lets players using [Female Gender Mod](https://modrinth.com/
 
 ## Downloads
 
-| Minecraft | Plugin | Tested Paper build |
-| --- | --- | --- |
-| 26.1.2 | [0.1.0](dist/female-gender-paper-0.1.0-paper-26.1.2.jar?raw=true) | 74 |
-| 26.2 | [0.1.1](dist/female-gender-paper-0.1.1-paper-26.2.jar?raw=true) | 135 |
+| Minecraft | Plugin | Tested Paper build | Java |
+| --- | --- | --- | --- |
+| 1.21.4 | [0.1.2](dist/female-gender-paper-0.1.2-paper-1.21.4.jar?raw=true) | 232 | 21 |
+| 1.21.7 | [0.1.2](dist/female-gender-paper-0.1.2-paper-1.21.7.jar?raw=true) | 32 | 21 |
+| 1.21.11 | [0.1.2](dist/female-gender-paper-0.1.2-paper-1.21.11.jar?raw=true) | 132 | 21 |
+| 26.1.2 | [0.1.0](dist/female-gender-paper-0.1.0-paper-26.1.2.jar?raw=true) | 74 | 25 |
+| 26.2 | [0.1.1](dist/female-gender-paper-0.1.1-paper-26.2.jar?raw=true) | 135 | 25 |
+| 26.3 | [0.1.2](dist/female-gender-paper-0.1.2-paper-26.3.jar?raw=true) | 273 | 25 |
 
 ## Installation
 
-1. Put the matching plugin JAR in the server's `plugins` folder and restart Paper. Both builds require Java 25.
-2. Players who want to share or see model settings need Female Gender Mod on their Fabric clients. Use the Fabric build for your Minecraft version. Female Gender Mod 5.0.0 and 5.1.0 are compatible with the supported setups. Players without the mod can still join.
+1. Put one plugin JAR in the server's `plugins` folder, matching your Paper version, and restart Paper. Use the Java version listed above.
+2. Players who want to share or see model settings need Female Gender Mod on their Fabric clients. Use the matching Fabric build from the [client compatibility table](https://github.com/AdminDDM/patpat-fgm#installation-and-compatible-versions). Players without the mod can still join.
 
 ## PatPatFGM support
 
-The plugin also relays targeted pats between clients running [PatPatFGM Support](https://github.com/AdminDDM/patpat-fgm). Use Support **0.1.5** for either of the Paper versions above. The [client compatibility table](https://github.com/AdminDDM/patpat-fgm#installation-and-compatible-versions) links the matching Female Gender Mod and PatPat builds. PatPatFGM Support is optional for appearance sync.
+The plugin also relays targeted pats between clients running [PatPatFGM Support](https://github.com/AdminDDM/patpat-fgm). Use the matching Fabric add-on: **0.1.5** on 26.1.2 and 26.2, or **0.1.4** on the other listed versions. The [client compatibility table](https://github.com/AdminDDM/patpat-fgm#installation-and-compatible-versions) links the matching Female Gender Mod and PatPat builds. PatPatFGM Support is optional for appearance sync.
 
-To stop other players using targeted pats on you, assign **Toggle Targeted Pats** in Minecraft's **Options → Controls → Key Binds → PatPatFGM Support**. When it's off, an attempted targeted pat falls back to a normal PatPat gesture. Turning it back on works without reconnecting. The toggle is kept on the client and the Paper server records it per player, so it remains off when you reconnect with the same settings.
+To stop other players using targeted pats on you, assign **Toggle Targeted Pats** in Minecraft's **Options → Controls → Key Binds → PatPatFGM Support**. On 1.21.11, look under **Gameplay** instead. When it's off, an attempted targeted pat falls back to a normal PatPat gesture. Turning it back on works without reconnecting. The toggle is kept on the client and the Paper server records it per player, so it remains off when you reconnect with the same settings.
 
 Install the separate [PatPat plugin](https://modrinth.com/plugin/patpat/version/5GCMlK4e) if you also want normal PatPat gestures to sync.
 
 ## Saved profiles
 
-Profiles are stored in `plugins/FemaleGenderPaper/profiles/`, one file per player UUID. The targeted-pats preference is stored in the server's player data, not in the profile files. If upgrading from PatPatFGMBridge, stop the server, remove the old JAR and copy `plugins/PatPatFGMBridge/profiles/` to the new data folder. The plugin does not share profiles across Paper servers.
+Profiles are stored in `plugins/FemaleGenderPaper/profiles/`, one file per player UUID. The targeted-pats preference is stored in the server's player data, not in the profile files. If upgrading from PatPatFGMBridge, stop the server, remove the old JAR and copy `plugins/PatPatFGMBridge/profiles/` to the new data folder. The plugin does not share profiles across Paper servers. Back up profiles before upgrading Minecraft: older Female Gender Mod versions use a different profile format.
 
 ## Build from source
 
-Use JDK 25 and the exact Paper build listed above.
+Use the JDK and exact Paper build listed above. Run the root build script for 26.1.2 or the script under `ports/<minecraft>/` for other versions. For example:
 
 ```sh
 bash build.sh /path/to/paper-26.1.2-74.jar
-bash ports/26.2/build.sh /path/to/paper-26.2-135.jar
+bash ports/1.21.7/build.sh /path/to/paper-1.21.7-32.jar
+bash ports/26.3/build.sh /path/to/paper-26.3-273.jar
 ```
 
 Each script puts its JAR in the `dist` folder beside the script.
