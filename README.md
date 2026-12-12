@@ -6,12 +6,12 @@ Female Gender Paper lets players using [Female Gender Mod](https://modrinth.com/
 
 | Minecraft | Plugin | Tested Paper build | Java |
 | --- | --- | --- | --- |
-| 1.21.4 | [0.1.2](dist/female-gender-paper-0.1.2-paper-1.21.4.jar?raw=true) | 232 | 21 |
-| 1.21.7 | [0.1.2](dist/female-gender-paper-0.1.2-paper-1.21.7.jar?raw=true) | 32 | 21 |
-| 1.21.11 | [0.1.2](dist/female-gender-paper-0.1.2-paper-1.21.11.jar?raw=true) | 132 | 21 |
-| 26.1.2 | [0.1.0](dist/female-gender-paper-0.1.0-paper-26.1.2.jar?raw=true) | 74 | 25 |
-| 26.2 | [0.1.1](dist/female-gender-paper-0.1.1-paper-26.2.jar?raw=true) | 135 | 25 |
-| 26.3 | [0.1.2](dist/female-gender-paper-0.1.2-paper-26.3.jar?raw=true) | 273 | 25 |
+| 1.21.4 | [0.1.2](https://github.com/AdminDDM/female-gender-paper/releases/download/v1.0/female-gender-paper-0.1.2-paper-1.21.4.jar) | 232 | 21 |
+| 1.21.7 | [0.1.2](https://github.com/AdminDDM/female-gender-paper/releases/download/v1.0/female-gender-paper-0.1.2-paper-1.21.7.jar) | 32 | 21 |
+| 1.21.11 | [0.1.2](https://github.com/AdminDDM/female-gender-paper/releases/download/v1.0/female-gender-paper-0.1.2-paper-1.21.11.jar) | 132 | 21 |
+| 26.1.2 | [0.1.0](https://github.com/AdminDDM/female-gender-paper/releases/download/v1.0/female-gender-paper-0.1.0-paper-26.1.2.jar) | 74 | 25 |
+| 26.2 | [0.1.1](https://github.com/AdminDDM/female-gender-paper/releases/download/v1.0/female-gender-paper-0.1.1-paper-26.2.jar) | 135 | 25 |
+| 26.3 | [0.1.2](https://github.com/AdminDDM/female-gender-paper/releases/download/v1.0/female-gender-paper-0.1.2-paper-26.3.jar) | 273 | 25 |
 
 ## Installation
 
