@@ -12,15 +12,19 @@ Female Gender Paper lets players using [Female Gender Mod](https://modrinth.com/
 ## Installation
 
 1. Put the matching plugin JAR in the server's `plugins` folder and restart Paper. Both builds require Java 25.
-2. Players who want to share or see model settings need Female Gender Mod on their Fabric clients. Version 5.0.0 was tested for both Minecraft versions. Players without the mod can still join.
+2. Players who want to share or see model settings need Female Gender Mod on their Fabric clients. Use the Fabric build for your Minecraft version. Female Gender Mod 5.0.0 and 5.1.0 are compatible with the supported setups. Players without the mod can still join.
 
 ## PatPatFGM support
 
-The plugin also relays special gestures between clients running [PatPatFGM Support](https://github.com/AdminDDM/patpat-fgm). This is optional and is not required for profile sync. Install the separate [PatPat plugin](https://modrinth.com/plugin/patpat) if you also want normal PatPat gestures to sync.
+The plugin also relays targeted pats between clients running [PatPatFGM Support](https://github.com/AdminDDM/patpat-fgm). Use Support **0.1.5** for either of the Paper versions above. The [client compatibility table](https://github.com/AdminDDM/patpat-fgm#installation-and-compatible-versions) links the matching Female Gender Mod and PatPat builds. PatPatFGM Support is optional for appearance sync.
+
+To stop other players using targeted pats on you, assign **Toggle Targeted Pats** in Minecraft's **Options → Controls → Key Binds → PatPatFGM Support**. When it's off, an attempted targeted pat falls back to a normal PatPat gesture. Turning it back on works without reconnecting. The toggle is kept on the client and the Paper server records it per player, so it remains off when you reconnect with the same settings.
+
+Install the separate [PatPat plugin](https://modrinth.com/plugin/patpat/version/5GCMlK4e) if you also want normal PatPat gestures to sync.
 
 ## Saved profiles
 
-Profiles are stored in `plugins/FemaleGenderPaper/profiles/`, one file per player UUID. If upgrading from PatPatFGMBridge, stop the server, remove the old JAR and copy `plugins/PatPatFGMBridge/profiles/` to the new data folder. The plugin does not share profiles across Paper servers.
+Profiles are stored in `plugins/FemaleGenderPaper/profiles/`, one file per player UUID. The targeted-pats preference is stored in the server's player data, not in the profile files. If upgrading from PatPatFGMBridge, stop the server, remove the old JAR and copy `plugins/PatPatFGMBridge/profiles/` to the new data folder. The plugin does not share profiles across Paper servers.
 
 ## Build from source
 
