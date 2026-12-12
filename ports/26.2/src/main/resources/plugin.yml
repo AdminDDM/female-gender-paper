@@ -1,0 +1,10 @@
+name: FemaleGenderPaper
+prefix: Female Gender Paper
+version: '0.1.1'
+main: rolano.bridge.PaperGenderBridge
+api-version: '26.2'
+author: rolano
+website: https://github.com/AdminDDM/female-gender-paper
+description: Syncs Female Gender Mod profiles and supports PatPatFGM Support.
+softdepend: [PatPatPlugin]
+
