@@ -6,6 +6,7 @@ Female Gender Paper lets players using [Female Gender Mod](https://modrinth.com/
 
 | Minecraft | Plugin | Tested Paper build | Java |
 | --- | --- | --- | --- |
+| 1.20.1 | [0.1.3 (source build)](ports/1.20.1/) | 196 | 17 |
 | 1.21.4 | [0.1.2](https://github.com/AdminDDM/female-gender-paper/releases/download/v1.0/female-gender-paper-0.1.2-paper-1.21.4.jar) | 232 | 21 |
 | 1.21.7 | [0.1.2](https://github.com/AdminDDM/female-gender-paper/releases/download/v1.0/female-gender-paper-0.1.2-paper-1.21.7.jar) | 32 | 21 |
 | 1.21.11 | [0.1.2](https://github.com/AdminDDM/female-gender-paper/releases/download/v1.0/female-gender-paper-0.1.2-paper-1.21.11.jar) | 132 | 21 |
@@ -14,7 +15,9 @@ Female Gender Paper lets players using [Female Gender Mod](https://modrinth.com/
 | 26.3 | [0.1.2](https://github.com/AdminDDM/female-gender-paper/releases/download/v1.0/female-gender-paper-0.1.2-paper-26.3.jar) | 273 | 25 |
 | 26.4 / 26.4.1 | [0.1.3 (source build)](ports/26.4/) | 71 / 84 (alpha) | 25 |
 
-The 0.1.3 build is a single JAR for both 26.4 and 26.4.1, tested on the listed experimental Paper builds. See [QA notes](docs/qa/26.4-26.4.1.md).
+The separate 1.20.1 build supports the legacy FGM Fabric 3.0.1 profile format. See [1.20.1 QA notes](docs/qa/1.20.1.md).
+
+The 26.4 / 26.4.1 build is a single JAR for both versions, tested on the listed experimental Paper builds. See [QA notes](docs/qa/26.4-26.4.1.md).
 
 ## Installation
 
@@ -23,13 +26,13 @@ The 0.1.3 build is a single JAR for both 26.4 and 26.4.1, tested on the listed e
 
 ## PatPatFGM support
 
-The plugin also relays targeted pats between clients running [PatPatFGM Support](https://github.com/AdminDDM/patpat-fgm). Use the matching Fabric add-on: **0.1.7** on 26.4 and 26.4.1 with FGM 5.1.1 and PatPat 1.3.3, **0.1.5** on 26.1.2 and 26.2, or **0.1.4** on the older listed versions. The [client compatibility table](https://github.com/AdminDDM/patpat-fgm#installation-and-compatible-versions) links the matching Female Gender Mod and PatPat builds. PatPatFGM Support is optional for appearance sync.
+The plugin also relays targeted pats between clients running [PatPatFGM Support](https://github.com/AdminDDM/patpat-fgm). Use the matching Fabric add-on: **0.1.7** on 1.20.1 with FGM 3.0.1 and PatPat 1.3.1, **0.1.7** on 26.4 and 26.4.1 with FGM 5.1.1 and PatPat 1.3.3, **0.1.5** on 26.1.2 and 26.2, or **0.1.4** on the older listed versions. The [client compatibility table](https://github.com/AdminDDM/patpat-fgm#installation-and-compatible-versions) links the matching Female Gender Mod and PatPat builds. PatPatFGM Support is optional for appearance sync.
 
-On 26.4 / 26.4.1, open **PatPatFGM Support Settings** through Mod Menu or assign **Open PatPatFGM settings** in Options → Controls → Key Binds. Disable incoming targeted pats there; the hand animation and sound have independent client-side controls.
+On 1.20.1 and 26.4 / 26.4.1, open **PatPatFGM Support Settings** through Mod Menu or assign **Open PatPatFGM settings** in Options → Controls → Key Binds. Disable incoming targeted pats there; the hand animation and sound have independent client-side controls.
 
-On older listed versions, to stop other players using targeted pats on you, assign **Toggle Targeted Pats** in Minecraft's **Options → Controls → Key Binds → PatPatFGM Support**. On 1.21.11, look under **Gameplay** instead. When it's off, an attempted targeted pat falls back to a normal PatPat gesture. Turning it back on works without reconnecting. The toggle is kept on the client and the Paper server records it per player, so it remains off when you reconnect with the same settings.
+On 1.21.4 through 26.3, to stop other players using targeted pats on you, assign **Toggle Targeted Pats** in Minecraft's **Options → Controls → Key Binds → PatPatFGM Support**. On 1.21.11, look under **Gameplay** instead. When it's off, an attempted targeted pat falls back to a normal PatPat gesture. Turning it back on works without reconnecting. The toggle is kept on the client and the Paper server records it per player, so it remains off when you reconnect with the same settings.
 
-Install the separate [PatPat plugin](https://modrinth.com/plugin/patpat) matching your Minecraft version if you also want normal PatPat gestures to sync. The optional normal-gesture plugin is not supplied by Female Gender Paper; verify that its own build supports your server version.
+Install the separate [PatPat plugin](https://modrinth.com/plugin/patpat) matching your Minecraft version if you also want normal PatPat gestures to sync. The optional normal-gesture plugin is not supplied by Female Gender Paper; verify that its own build supports your server version. For 1.20.1, the [PatPat 1.2.5 plugin](https://modrinth.com/plugin/patpat/version/5GCMlK4e) declares Paper 1.20.1 support.
 
 ## Saved profiles
 
@@ -41,6 +44,7 @@ Use the JDK and exact Paper build listed above. Run the root build script for 26
 
 ```sh
 bash build.sh /path/to/paper-26.1.2-74.jar
+bash ports/1.20.1/build.sh /path/to/paper-1.20.1-196.jar
 bash ports/1.21.7/build.sh /path/to/paper-1.21.7-32.jar
 bash ports/26.3/build.sh /path/to/paper-26.3-273.jar
 bash ports/26.4/build.sh /path/to/paper-26.4-71.jar
