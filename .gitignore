@@ -1,3 +1,12 @@
 build/
 
 dist/
+/servers/
+/tools/
+/mojang/
+/clients/
+/folia/qa/classes/
+/folia/qa/*.jar
+/folia/qa/node_modules/
+/folia/qa/__pycache__/
+/folia/qa/results/

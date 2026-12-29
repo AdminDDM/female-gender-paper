@@ -1,8 +1,26 @@
 # Female Gender Paper
 
-Female Gender Paper lets players using [Female Gender Mod](https://modrinth.com/mod/female-gender) see each other's model settings on a Paper server. The plugin saves profiles by UUID so other players can still see those settings after a reconnect or server restart. It works in online and offline mode as long as each player keeps the same UUID.
+Female Gender Paper lets players using [Female Gender Mod](https://modrinth.com/mod/female-gender) see each other's model settings on a Paper or Folia server. The plugin saves profiles by UUID so other players can still see those settings after a reconnect or server restart. It works in online and offline mode as long as each player keeps the same UUID.
 
-## Downloads
+## Folia support (0.1.4)
+
+Download the two Folia builds on [Modrinth](https://modrinth.com/plugin/female-gender-paper/versions). Put only the JAR that matches your Minecraft server version in `plugins`.
+
+| Folia Minecraft | Matching Female Gender Mod (Fabric) | JAR | Java |
+| --- | --- | --- | --- |
+| 1.20.1 | 3.0.1 | 1.20–1.21 | 17 |
+| 1.20.2, 1.20.4 | 3.2.1 | 1.20–1.21 | 17 |
+| 1.20.6 | 3.2.1 | 1.20–1.21 | 21 |
+| 1.21.4 | 4.3.3 | 1.20–1.21 | 21 |
+| 1.21.5, 1.21.6, 1.21.8 | 4.3.4 | 1.20–1.21 | 21 |
+| 1.21.11 | 5.0.0-Beta.3 | 1.20–1.21 | 21 |
+| 26.1.2, 26.2, 26.3 | 5.1.0 / 5.1.1 | 26.x | 25 |
+
+The plugin keeps the original profile formats and player UUID storage. On Folia, profile and gesture work runs only on the owning player tick region. Profiles are replayed when players begin tracking one another, including moving between regions; player visibility and targeted-pat consent are respected. PatPatFGM is optional and requires a matching add-on version. The original Paper, Purpur and Spigot downloads remain available; do not install both JARs. There are no official Folia builds for 26.4 or 26.4.1 at the time of this release.
+
+All twelve Folia builds listed above passed real dedicated-server packet-protocol tests, including two separate regions and reconnect/restart persistence. See [Folia QA results](docs/qa/folia-0.1.4.md). The public Fabric client packages were inspected for the matching wire formats; these tests use TCP protocol clients, not the graphical game or a running Fabric mod.
+
+## Downloads (Paper)
 
 | Minecraft | Plugin | Tested Paper build | Java |
 | --- | --- | --- | --- |
@@ -21,7 +39,7 @@ The 26.4 / 26.4.1 build is a single JAR for both versions, tested on the listed 
 
 ## Installation
 
-1. Put one plugin JAR in the server's `plugins` folder, matching your Paper version, and restart Paper. Use the Java version listed above.
+1. Put one plugin JAR in the server's `plugins` folder, matching your server version, and restart the server. Use the Java version listed above.
 2. Players who want to share or see model settings need Female Gender Mod on their Fabric clients. Use the matching Fabric build from the [client compatibility table](https://github.com/AdminDDM/patpat-fgm#installation-and-compatible-versions). Players without the mod can still join.
 
 ## PatPatFGM support
@@ -30,17 +48,19 @@ The plugin also relays targeted pats between clients running [PatPatFGM Support]
 
 On 1.20.1 and 26.4 / 26.4.1, open **PatPatFGM Support Settings** through Mod Menu or assign **Open PatPatFGM settings** in Options → Controls → Key Binds. Disable incoming targeted pats there; the hand animation and sound have independent client-side controls.
 
-On 1.21.4 through 26.3, to stop other players using targeted pats on you, assign **Toggle Targeted Pats** in Minecraft's **Options → Controls → Key Binds → PatPatFGM Support**. On 1.21.11, look under **Gameplay** instead. When it's off, an attempted targeted pat falls back to a normal PatPat gesture. Turning it back on works without reconnecting. The toggle is kept on the client and the Paper server records it per player, so it remains off when you reconnect with the same settings.
+On 1.21.4 through 26.3, to stop other players using targeted pats on you, assign **Toggle Targeted Pats** in Minecraft's **Options → Controls → Key Binds → PatPatFGM Support**. On 1.21.11, look under **Gameplay** instead. When it's off, an attempted targeted pat falls back to a normal PatPat gesture. Turning it back on works without reconnecting. The toggle is kept on the client and the server records it per player, so it remains off when you reconnect with the same settings.
 
 Install the separate [PatPat plugin](https://modrinth.com/plugin/patpat) matching your Minecraft version if you also want normal PatPat gestures to sync. The optional normal-gesture plugin is not supplied by Female Gender Paper; verify that its own build supports your server version. For 1.20.1, the [PatPat 1.2.5 plugin](https://modrinth.com/plugin/patpat/version/5GCMlK4e) declares Paper 1.20.1 support.
 
 ## Saved profiles
 
-Profiles are stored in `plugins/FemaleGenderPaper/profiles/`, one file per player UUID. The targeted-pats preference is stored in the server's player data, not in the profile files. If upgrading from PatPatFGMBridge, stop the server, remove the old JAR and copy `plugins/PatPatFGMBridge/profiles/` to the new data folder. The plugin does not share profiles across Paper servers. Back up profiles before upgrading Minecraft: older Female Gender Mod versions use a different profile format.
+Profiles are stored in `plugins/FemaleGenderPaper/profiles/`, one file per player UUID. The targeted-pats preference is stored in the server's player data, not in the profile files. If upgrading from PatPatFGMBridge, stop the server, remove the old JAR and copy `plugins/PatPatFGMBridge/profiles/` to the new data folder. The plugin does not share profiles across servers. Back up profiles before upgrading Minecraft: older Female Gender Mod versions use a different profile format.
 
 ## Build from source
 
-Use the JDK and exact Paper build listed above. Run the root build script for 26.1.2 or the script under `ports/<minecraft>/` for other versions. For example:
+For Folia, expand official Folia 1.20.1 and 26.1.2 server JARs using their required JVMs and `-Dpaperclip.patchonly=true`. Set `JAVA_HOME` to JDK 25 and run `bash folia/build.sh /path/to/expanded-folia-1.20.1 /path/to/expanded-folia-26.1.2`. The two builds are placed in `folia/dist/`. The QA harness is under [`folia/qa`](folia/qa/).
+
+For the existing Paper builds, use the JDK and exact Paper build listed above. Run the root build script for 26.1.2 or the script under `ports/<minecraft>/` for other versions. For example:
 
 ```sh
 bash build.sh /path/to/paper-26.1.2-74.jar
