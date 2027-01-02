@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 set -euo pipefail
-server=$(realpath "${1:?Expanded Folia 1.20.1 server directory}")
+server=$(realpath "${1:?Expanded Folia 1.19.4 server directory}")
 javac=${JAVA_HOME:+$JAVA_HOME/bin/}javac; jar=${JAVA_HOME:+$JAVA_HOME/bin/}jar
 cd "$(dirname "$0")"
 rm -rf classes;mkdir -p classes
@@ -10,7 +10,7 @@ cat > classes/plugin.yml <<YAML
 name: FgmQA
 version: 1.0
 main: qa.FgmQA
-api-version: 1.20
+api-version: 1.19
 folia-supported: true
 commands:
   fgmqa:

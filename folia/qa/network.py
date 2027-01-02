@@ -54,7 +54,7 @@ class OldClient(Events):
  def close(self):self.dead=True;self.hub.send(dict(op='close',name=self.name));time.sleep(.3)
 class ModernHub:
  def __init__(self,version,port,server,javap):
-  self.version=version;self.port=port;self.modern=version.startswith('26.');self.variable=version=='1.21.11';self.POUT='female_gender_mod:clientbound/sync' if self.modern else 'wildfire_gender:sync';self.HIN='female_gender_mod:serverbound/hello' if self.modern else 'wildfire_gender:serverbound/hello';self.HOUT='female_gender_mod:clientbound/hello' if self.modern else 'wildfire_gender:clientbound/hello';self.channels=[self.POUT,EFF,RED]+([self.HOUT] if self.variable else []);self.T={};self.N={}
+  self.version=version;self.port=port;self.modern=version.startswith('26.');self.variable=version in ['1.21.10','1.21.11'];self.POUT='female_gender_mod:clientbound/sync' if self.modern else 'wildfire_gender:sync';self.HIN='female_gender_mod:serverbound/hello' if self.modern else 'wildfire_gender:serverbound/hello';self.HOUT='female_gender_mod:clientbound/hello' if self.modern else 'wildfire_gender:clientbound/hello';self.channels=[self.POUT,EFF,RED]+([self.HOUT] if self.variable else []);self.T={};self.N={}
   jar=next((server/'versions'/version).glob('*.jar'))
   with zipfile.ZipFile(jar) as z:self.protocol=json.loads(z.read('version.json'))['protocol_version']
   for state,f in [('login','login.LoginProtocols'),('config','configuration.ConfigurationProtocols'),('game','game.GameProtocols')]:

@@ -1,0 +1,86 @@
+PASS 1 plugin enabled with expected scheduler
+Traceback (most recent call last):
+  File "folia/qa/test.py", line 84, in <module>
+    run()
+  File "folia/qa/test.py", line 59, in run
+    start(1);a=join('QAActor');b=join('QATarget');r=join('QARemote');q=join('QASecond');v=join('QAVanilla',False)
+               ^^^^^^^^^^^^^^^
+  File "folia/qa/test.py", line 37, in join
+    c=hub.connect(name,mod);clients.append(c);check(c.entity is not None,'joined '+name)
+      ^^^^^^^^^^^^^^^^^^^^^
+  File "folia/qa/network.py", line 64, in connect
+    def connect(self,name,mod=True):c=ModernClient(self,name,mod);c.wait(lambda:c.joined,30);time.sleep(.4);return c
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "folia/qa/network.py", line 68, in __init__
+    super().__init__(name);self.h=h;self.mod=mod;self.state='login';self.s=socket.create_connection(('127.0.0.1',h.port),timeout=10);self.s.settimeout(None);self.lock=threading.Lock();self.compression=None
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-stdlib>/socket.py", line 865, in create_connection
+    raise exceptions[0]
+  File "<python-stdlib>/socket.py", line 850, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+SERVER TAIL > 
+  
+[11:47:09 INFO]: [RegionShutdownThread] Closed player inventories
+> 
+  
+[11:47:09 INFO]: [RegionShutdownThread] Saving chunks...
+> 
+  
+[11:47:09 INFO]: [RegionShutdownThread] Saving chunks around region around chunk [-64, -26] in world 'world'
+> 
+  
+[11:47:09 INFO]: [ChunkHolderManager] Saved 196 block chunks, 0 entity chunks, 0 poi chunks in world 'world' in 0.11s
+> 
+  
+[11:47:09 INFO]: [RegionShutdownThread] Saving chunks around region around chunk [-19, 19] in world 'world'
+> 
+  
+[11:47:10 INFO]: [ChunkHolderManager] Saved 578 block chunks, 0 entity chunks, 0 poi chunks in world 'world' in 0.58s
+> 
+  
+[11:47:10 INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+> 
+  
+[11:47:10 INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+> 
+  
+[11:47:10 INFO]: [RegionShutdownThread] Saved chunks
+> 
+  
+[11:47:10 INFO]: [RegionShutdownThread] Saving level data...
+
+PASS 2 clean shutdown
+Traceback (most recent call last):
+  File "folia/qa/test.py", line 84, in <module>
+    run()
+  File "folia/qa/test.py", line 59, in run
+    start(1);a=join('QAActor');b=join('QATarget');r=join('QARemote');q=join('QASecond');v=join('QAVanilla',False)
+               ^^^^^^^^^^^^^^^
+  File "folia/qa/test.py", line 37, in join
+    c=hub.connect(name,mod);clients.append(c);check(c.entity is not None,'joined '+name)
+      ^^^^^^^^^^^^^^^^^^^^^
+  File "folia/qa/network.py", line 64, in connect
+    def connect(self,name,mod=True):c=ModernClient(self,name,mod);c.wait(lambda:c.joined,30);time.sleep(.4);return c
+                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "folia/qa/network.py", line 68, in __init__
+    super().__init__(name);self.h=h;self.mod=mod;self.state='login';self.s=socket.create_connection(('127.0.0.1',h.port),timeout=10);self.s.settimeout(None);self.lock=threading.Lock();self.compression=None
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<python-stdlib>/socket.py", line 865, in create_connection
+    raise exceptions[0]
+  File "<python-stdlib>/socket.py", line 850, in create_connection
+    sock.connect(sa)
+ConnectionRefusedError: [Errno 111] Connection refused
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "folia/qa/test.py", line 87, in <module>
+    try:stop()
+        ^^^^^^
+  File "folia/qa/test.py", line 32, in stop
+    check(not any(failure(l) for l in log),'no Folia thread ownership or plugin exception')
+  File "folia/qa/test.py", line 8, in check
+    assert test,label;checkcount+=1;print('PASS',checkcount,label,flush=True)
+           ^^^^
+AssertionError: no Folia thread ownership or plugin exception

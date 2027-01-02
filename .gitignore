@@ -10,3 +10,6 @@ dist/
 /folia/qa/node_modules/
 /folia/qa/__pycache__/
 /folia/qa/results/
+
+/folia/qa/codec-classes/
+/folia/qa/results-015/

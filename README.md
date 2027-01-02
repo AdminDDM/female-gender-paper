@@ -6,23 +6,25 @@ Female Gender Paper lets players using [Female Gender Mod](https://modrinth.com/
 
 The new [Paper/Leaf ports](paper/) extend compatibility to older and previously missing Fabric FGM protocols. The separate 26.x build retains the existing configuration-stage handshake and adds tested Leaf support. Use only a build explicitly listed in the [QA matrix](docs/qa/paper-leaf-0.1.5.md); Leaf has no official builds for some Minecraft versions available on Paper. Older published Paper/Folia releases remain available.
 
-## Folia support (0.1.4)
+## Folia support (0.1.5)
 
 Download the two Folia builds on [Modrinth](https://modrinth.com/plugin/female-gender-paper/versions). Put only the JAR that matches your Minecraft server version in `plugins`.
 
 | Folia Minecraft | Matching Female Gender Mod (Fabric) | JAR | Java |
 | --- | --- | --- | --- |
-| 1.20.1 | 3.0.1 | 1.20–1.21 | 17 |
-| 1.20.2, 1.20.4 | 3.2.1 | 1.20–1.21 | 17 |
-| 1.20.6 | 3.2.1 | 1.20–1.21 | 21 |
-| 1.21.4 | 4.3.3 | 1.20–1.21 | 21 |
-| 1.21.5, 1.21.6, 1.21.8 | 4.3.4 | 1.20–1.21 | 21 |
-| 1.21.11 | 5.0.0-Beta.3 | 1.20–1.21 | 21 |
+| 1.19.4 | 3.0.1 | 1.19–1.21 | 17 |
+| 1.20.1 | 3.0.1 | 1.19–1.21 | 17 |
+| 1.20.2, 1.20.4 | 3.2.1 | 1.19–1.21 | 17 |
+| 1.20.6 | 3.2.1 | 1.19–1.21 | 21 |
+| 1.21.4 | 4.3.3 | 1.19–1.21 | 21 |
+| 1.21.5, 1.21.6, 1.21.8 | 4.3.4 | 1.19–1.21 | 21 |
+| 1.21.11 | 5.0.0-Beta.3 | 1.19–1.21 | 21 |
 | 26.1.2, 26.2, 26.3 | 5.1.0 / 5.1.1 | 26.x | 25 |
+| 26.4.1 | 5.1.1 | 26.x | 25 |
 
-The plugin keeps the original profile formats and player UUID storage. On Folia, profile and gesture work runs only on the owning player tick region. Profiles are replayed when players begin tracking one another, including moving between regions; player visibility and targeted-pat consent are respected. PatPatFGM is optional and requires a matching add-on version. The original Paper, Purpur and Spigot downloads remain available; do not install both JARs. There are no official Folia builds for 26.4 or 26.4.1 at the time of this release.
+The plugin keeps the original profile formats and player UUID storage. On Folia, profile and gesture work runs only on the owning player tick region. Profiles are replayed when players begin tracking one another, including moving between regions; player visibility and targeted-pat consent are respected. PatPatFGM is optional and requires a matching add-on version. The original Paper, Purpur and Spigot downloads remain available; do not install both JARs. There is no official downloadable Folia build for 26.4; 26.4.1 is an upstream Alpha build. No official Folia builds were found for 1.18.2, 1.19.2, 1.21.1, 1.21.7, 1.21.9 or 1.21.10.
 
-All twelve Folia builds listed above passed real dedicated-server packet-protocol tests, including two separate regions and reconnect/restart persistence. See [Folia QA results](docs/qa/folia-0.1.4.md). The public Fabric client packages were inspected for the matching wire formats; these tests use TCP protocol clients, not the graphical game or a running Fabric mod.
+All fourteen Folia builds listed above passed 666 real dedicated-server assertions, including two separate regions and reconnect/restart persistence. The original published FGM 26.4.1 codec also passed three encode/decode checks. See [Folia 0.1.5 QA results](docs/qa/folia-0.1.5.md). The public Fabric client packages were inspected for the matching wire formats; these tests use TCP protocol clients, not the graphical game or a running Fabric mod.
 
 ## Downloads (Paper)
 
@@ -62,7 +64,7 @@ Profiles are stored in `plugins/FemaleGenderPaper/profiles/`, one file per playe
 
 ## Build from source
 
-For Folia, expand official Folia 1.20.1 and 26.1.2 server JARs using their required JVMs and `-Dpaperclip.patchonly=true`. Set `JAVA_HOME` to JDK 25 and run `bash folia/build.sh /path/to/expanded-folia-1.20.1 /path/to/expanded-folia-26.1.2`. The two builds are placed in `folia/dist/`. The QA harness is under [`folia/qa`](folia/qa/).
+For Folia, expand official Folia 1.19.4 and 26.1.2 server JARs using their required JVMs and `-Dpaperclip.patchonly=true`. Set `JAVA_HOME` to JDK 25 and run `bash folia/build.sh /path/to/expanded-folia-1.19.4 /path/to/expanded-folia-26.1.2`. The two builds are placed in `folia/dist/`. The QA harness is under [`folia/qa`](folia/qa/).
 
 For the existing Paper builds, use the JDK and exact Paper build listed above. Run the root build script for 26.1.2 or the script under `ports/<minecraft>/` for other versions. For example:
 

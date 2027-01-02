@@ -1,0 +1,53 @@
+PASS 1 plugin enabled with expected scheduler
+PASS 2 joined QAActor
+PASS 3 configuration HELLO for QAActor
+PASS 4 joined QATarget
+PASS 5 configuration HELLO for QATarget
+PASS 6 joined QARemote
+PASS 7 configuration HELLO for QARemote
+PASS 8 joined QASecond
+PASS 9 configuration HELLO for QASecond
+PASS 10 joined QAVanilla
+PASS 11 server confirms both region ownership contexts
+PASS 12 local FGM sync
+PASS 13 simultaneous independent region sync
+PASS 14 vanilla receives no appearance packet
+PASS 15 distant region visibility deferred safely
+PASS 16 local actor effect
+PASS 17 local target effect
+PASS 18 remote actor effect
+PASS 19 remote target effect
+PASS 20 vanilla receives no targeted effect
+PASS 21 effects do not leak across regions
+PASS 22 foreign-region target rejected
+PASS 23 opt-out produces reduced request
+PASS 24 opt-out prevents recipient effect
+PASS 25 joined QATarget
+PASS 26 configuration HELLO for QATarget
+PASS 27 opt-out persists on reconnect
+PASS 28 reenable works without reconnect
+PASS 29 hidden player profile not exposed
+PASS 30 show restores latest profile
+PASS 31 profile update
+PASS 32 invalid payload rejected
+PASS 33 male profile sync
+PASS 34 ineligible target rejected
+PASS 35 female profile restored
+PASS 36 malformed pat rejected
+PASS 37 unregistered sender rejected
+PASS 38 wall blocks target gesture
+PASS 39 profile replayed when player approaches from another region
+PASS 40 last rapid update persisted at disconnect
+PASS 41 large legal UV profile exercises expanded storage bound
+PASS 42 clean shutdown
+PASS 43 no Folia thread ownership or plugin exception
+PASS 44 plugin enabled with expected scheduler
+PASS 45 joined QAActor
+PASS 46 configuration HELLO for QAActor
+PASS 47 joined QATarget
+PASS 48 configuration HELLO for QATarget
+PASS 49 saved profile replayed after full server restart
+PASS 50 opt-out persists after full restart
+PASS 51 clean shutdown
+PASS 52 no Folia thread ownership or plugin exception
+QA_DONE folia 26.2 52
