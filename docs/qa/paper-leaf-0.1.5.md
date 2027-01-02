@@ -53,3 +53,7 @@ Java 17 (Temurin 17.0.21.1) was used on Paper 1.18.2 and 1.19.2; Java 21 (OpenJD
 - `female-gender-paper-0.1.5-paper-leaf-26.x.jar` (byte-identical release-name copy of tested `...-leaf-26.x.jar`) SHA256 `775c810921b9f6cb47c9df7f37237b2ab598675c1d83b9cb4ef69737fbd8f5ca`
 
 Official builds: [Paper archive](https://fill.papermc.io/v3/projects/paper), [Leaf releases](https://github.com/Winds-Studio/Leaf/releases).
+
+## Additional actual-client integration: Fabric 1.21.10 → Paper
+
+Two original Minecraft 1.21.10 graphical Fabric clients with FGM 5.0.0-Beta.2 and PatPat 1.3.1 connected to actual Paper build 130 running Female Gender Paper 0.1.5. Male-to-female FGM profile update, both targeted sides, effects on actor and recipient, sound events, opt-out reduced fallback, and re-enable passed. The protocol matrix above remains separately counted; these are additional graphical-client observations. See [the client QA report](https://github.com/AdminDDM/patpat-fgm/blob/main/docs/qa/1.21.10-fabric.md).
