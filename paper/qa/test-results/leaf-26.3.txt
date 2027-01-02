@@ -1,0 +1,49 @@
+PASS 1 plugin enabled with expected scheduler
+PASS 2 joined QAActor
+PASS 3 configuration HELLO for QAActor
+PASS 4 joined QATarget
+PASS 5 configuration HELLO for QATarget
+PASS 6 joined QARemote
+PASS 7 configuration HELLO for QARemote
+PASS 8 joined QASecond
+PASS 9 configuration HELLO for QASecond
+PASS 10 joined QAVanilla
+PASS 11 server confirms both region ownership contexts
+PASS 12 local FGM sync
+PASS 13 simultaneous independent region sync
+PASS 14 vanilla receives no appearance packet
+PASS 15 local actor effect
+PASS 16 local target effect
+PASS 17 remote actor effect
+PASS 18 remote target effect
+PASS 19 vanilla receives no targeted effect
+PASS 20 effects do not leak across regions
+PASS 21 foreign-region target rejected
+PASS 22 opt-out produces reduced request
+PASS 23 opt-out prevents recipient effect
+PASS 24 joined QATarget
+PASS 25 configuration HELLO for QATarget
+PASS 26 opt-out persists on reconnect
+PASS 27 reenable works without reconnect
+PASS 28 hidden player profile not exposed
+PASS 29 profile update
+PASS 30 invalid payload rejected
+PASS 31 male profile sync
+PASS 32 ineligible target rejected
+PASS 33 female profile restored
+PASS 34 malformed pat rejected
+PASS 35 unregistered sender rejected
+PASS 36 wall blocks target gesture
+PASS 37 last rapid update persisted at disconnect
+PASS 38 clean shutdown
+PASS 39 no Folia thread ownership or plugin exception
+PASS 40 plugin enabled with expected scheduler
+PASS 41 joined QAActor
+PASS 42 configuration HELLO for QAActor
+PASS 43 joined QATarget
+PASS 44 configuration HELLO for QATarget
+PASS 45 saved profile replayed after full server restart
+PASS 46 opt-out persists after full restart
+PASS 47 clean shutdown
+PASS 48 no Folia thread ownership or plugin exception
+QA_DONE leaf 26.3 48

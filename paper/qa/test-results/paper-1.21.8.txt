@@ -1,0 +1,43 @@
+PASS 1 plugin enabled with expected scheduler
+PASS 2 joined QAActor
+PASS 3 joined QATarget
+PASS 4 joined QARemote
+PASS 5 joined QASecond
+PASS 6 joined QAVanilla
+PASS 7 server confirms both region ownership contexts
+PASS 8 local FGM sync
+PASS 9 simultaneous independent region sync
+PASS 10 vanilla receives no appearance packet
+PASS 11 local actor effect
+PASS 12 local target effect
+PASS 13 remote actor effect
+PASS 14 remote target effect
+PASS 15 vanilla receives no targeted effect
+PASS 16 effects do not leak across regions
+PASS 17 foreign-region target rejected
+PASS 18 opt-out produces reduced request
+PASS 19 opt-out prevents recipient effect
+PASS 20 joined QATarget
+PASS 21 opt-out persists on reconnect
+PASS 22 reenable works without reconnect
+PASS 23 hidden player profile not exposed
+PASS 24 profile update
+PASS 25 invalid payload rejected
+PASS 26 spoofed UUID rejected
+PASS 27 male profile sync
+PASS 28 ineligible target rejected
+PASS 29 female profile restored
+PASS 30 malformed pat rejected
+PASS 31 unregistered sender rejected
+PASS 32 wall blocks target gesture
+PASS 33 last rapid update persisted at disconnect
+PASS 34 clean shutdown
+PASS 35 no Folia thread ownership or plugin exception
+PASS 36 plugin enabled with expected scheduler
+PASS 37 joined QAActor
+PASS 38 joined QATarget
+PASS 39 saved profile replayed after full server restart
+PASS 40 opt-out persists after full restart
+PASS 41 clean shutdown
+PASS 42 no Folia thread ownership or plugin exception
+QA_DONE paper 1.21.8 42

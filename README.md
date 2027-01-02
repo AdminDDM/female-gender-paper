@@ -2,6 +2,10 @@
 
 Female Gender Paper lets players using [Female Gender Mod](https://modrinth.com/mod/female-gender) see each other's model settings on a Paper or Folia server. The plugin saves profiles by UUID so other players can still see those settings after a reconnect or server restart. It works in online and offline mode as long as each player keeps the same UUID.
 
+## Additional Paper and Leaf ports (0.1.5)
+
+The new [Paper/Leaf ports](paper/) extend compatibility to older and previously missing Fabric FGM protocols. The separate 26.x build retains the existing configuration-stage handshake and adds tested Leaf support. Use only a build explicitly listed in the [QA matrix](docs/qa/paper-leaf-0.1.5.md); Leaf has no official builds for some Minecraft versions available on Paper. Older published Paper/Folia releases remain available.
+
 ## Folia support (0.1.4)
 
 Download the two Folia builds on [Modrinth](https://modrinth.com/plugin/female-gender-paper/versions). Put only the JAR that matches your Minecraft server version in `plugins`.
