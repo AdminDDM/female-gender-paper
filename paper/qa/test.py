@@ -44,7 +44,7 @@ def body(bust=.55,gender=0):
   return bytes([1,gender])+struct.pack('>5f',0,0,0,bust,.05)+b'\x00'+b'\x00'*4+struct.pack('>?f?',True,1.,False)
  if UV:return struct.pack('>Bf?f??2f3f?f',gender,bust,True,1.,True,False,.34,.95,0,0,0,False,.05)+b''.join(vi(i%16-1) for i in range(80))
  if VAR:return struct.pack('>Bf?f??2f3f?f',gender,bust,True,1.,True,False,.34,.95,0,0,0,False,.05)+ (vi(1)+vi(3)+b''.join(vi(x) for x in [1,2,-1,8])+b'\x00'*3)
- if V=='1.18.2':return struct.pack('>Bf????5f?f',gender,bust,True,False,True,True,.34,.95,0,0,0,False,.05)
+ if V in ['1.18.2','1.19.2']:return struct.pack('>Bf????5f?f',gender,bust,True,False,True,True,.34,.95,0,0,0,False,.05)
  if LEG:return struct.pack('>Bf???5f?f',gender,bust,True,False,True,.34,.95,0,0,0,False,.05)
  return struct.pack('>Bf?f??5f?f',gender,bust,True,1.,True,False,.34,.95,0,0,0,False,.05)
 def wire(c,b):return uid(c.name).bytes+b
@@ -65,6 +65,8 @@ def run():
  b.close();time.sleep(.7);b=join('QATarget');place(b,2016,2018);time.sleep(.6);reset();msg=pat(a,b);expect(a,RED,msg[:4],'opt-out persists on reconnect');b.custom(OPT,b'\1');time.sleep(.3);reset();msg=pat(a,b);expect(b,EFF,msg,'reenable works without reconnect')
  reset();cmd('fgmqa hide QAActor QATarget','QA_HIDE QAActor QATarget');reset();send_profile(b,body(.62));none(a,POUT,'hidden player profile not exposed');cmd('fgmqa show QAActor QATarget','QA_SHOW QAActor QATarget');expect(a,POUT,wire(b,body(.62)),'show restores latest profile') if FOLIA else None
  reset();send_profile(b,body(.64));expect(a,POUT,wire(b,body(.64)),'profile update');reset();b.custom(PIN,b'\xff');none(a,POUT,'invalid payload rejected');
+ if V=='1.19.2':
+  reset();wrong=body(.65);send_profile(b,wrong[:7]+wrong[8:]);none(a,POUT,'33-byte 1.19.3 profile rejected on 1.19.2')
  if not MOD:reset();b.custom(PIN,wire(a,body(.65)));none(a,POUT,'spoofed UUID rejected')
  reset();send_profile(b,body(.66,1));expect(a,POUT,wire(b,body(.66,1)),'male profile sync');reset();pat(a,b);none(a,EFF,'ineligible target rejected');reset();send_profile(b,body(.67));expect(a,POUT,wire(b,body(.67)),'female profile restored')
  reset();pat(a,b,2);none(a,EFF,'malformed pat rejected');reset();pat(v,b);none(b,EFF,'unregistered sender rejected')

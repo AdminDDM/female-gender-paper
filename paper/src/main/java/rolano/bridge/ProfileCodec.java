@@ -3,7 +3,7 @@ import java.nio.ByteBuffer;
 import java.util.UUID;
 enum ProfileCodec {
  LEGACY_18,LEGACY,FIXED,UV_FIXED,VARIABLE,MODERN;
- static ProfileCodec forVersion(String v){if(v.startsWith("26."))return MODERN;if(v.equals("1.18.2"))return LEGACY_18;if(v.equals("1.19.2")||v.equals("1.21.1"))return LEGACY;if(v.equals("1.21.9"))return UV_FIXED;if(v.equals("1.21.10")||v.equals("1.21.11"))return VARIABLE;if(v.startsWith("1.21."))return FIXED;if(v.startsWith("1.20."))return LEGACY;throw new IllegalArgumentException("Unsupported Minecraft version: "+v);}
+ static ProfileCodec forVersion(String v){if(v.startsWith("26."))return MODERN;if(v.equals("1.18.2")||v.equals("1.19.2"))return LEGACY_18;if(v.equals("1.21.1"))return LEGACY;if(v.equals("1.21.9"))return UV_FIXED;if(v.equals("1.21.10")||v.equals("1.21.11"))return VARIABLE;if(v.startsWith("1.21."))return FIXED;if(v.startsWith("1.20."))return LEGACY;throw new IllegalArgumentException("Unsupported Minecraft version: "+v);}
  String profileIn(){return this==MODERN?"female_gender_mod:serverbound/sync":"wildfire_gender:send_gender_info";}
  String profileOut(){return this==MODERN?"female_gender_mod:clientbound/sync":"wildfire_gender:sync";}
  String helloIn(){return this==MODERN?"female_gender_mod:serverbound/hello":this==VARIABLE?"wildfire_gender:serverbound/hello":null;}

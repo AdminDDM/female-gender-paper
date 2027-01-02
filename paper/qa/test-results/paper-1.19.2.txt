@@ -23,21 +23,22 @@ PASS 22 reenable works without reconnect
 PASS 23 hidden player profile not exposed
 PASS 24 profile update
 PASS 25 invalid payload rejected
-PASS 26 spoofed UUID rejected
-PASS 27 male profile sync
-PASS 28 ineligible target rejected
-PASS 29 female profile restored
-PASS 30 malformed pat rejected
-PASS 31 unregistered sender rejected
-PASS 32 wall blocks target gesture
-PASS 33 last rapid update persisted at disconnect
-PASS 34 clean shutdown
-PASS 35 no Folia thread ownership or plugin exception
-PASS 36 plugin enabled with expected scheduler
-PASS 37 joined QAActor
-PASS 38 joined QATarget
-PASS 39 saved profile replayed after full server restart
-PASS 40 opt-out persists after full restart
-PASS 41 clean shutdown
-PASS 42 no Folia thread ownership or plugin exception
-QA_DONE paper 1.19.2 42
+PASS 26 33-byte 1.19.3 profile rejected on 1.19.2
+PASS 27 spoofed UUID rejected
+PASS 28 male profile sync
+PASS 29 ineligible target rejected
+PASS 30 female profile restored
+PASS 31 malformed pat rejected
+PASS 32 unregistered sender rejected
+PASS 33 wall blocks target gesture
+PASS 34 last rapid update persisted at disconnect
+PASS 35 clean shutdown
+PASS 36 no Folia thread ownership or plugin exception
+PASS 37 plugin enabled with expected scheduler
+PASS 38 joined QAActor
+PASS 39 joined QATarget
+PASS 40 saved profile replayed after full server restart
+PASS 41 opt-out persists after full restart
+PASS 42 clean shutdown
+PASS 43 no Folia thread ownership or plugin exception
+QA_DONE paper 1.19.2 43

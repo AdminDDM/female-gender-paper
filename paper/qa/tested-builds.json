@@ -4,7 +4,7 @@
     "version": "1.18.2",
     "build": 388,
     "server_sha256": "0578f18f4d632b494b468ec56b3b414b5b56fea087ee7d39cf6dcdf4c9d01f05",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -13,8 +13,8 @@
     "version": "1.19.2",
     "build": 307,
     "server_sha256": "2eb5c7459ec94bcdc597ed711d549a3ab4b0fda13e412a0792a1a069b5903864",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
-    "assertions": 42,
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
+    "assertions": 43,
     "status": "PASS"
   },
   {
@@ -22,7 +22,7 @@
     "version": "1.21.1",
     "build": 133,
     "server_sha256": "39bd8c00b9e18de91dcabd3cc3dcfa5328685a53b7187a2f63280c22e2d287b9",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -31,7 +31,7 @@
     "version": "1.21.4",
     "build": 232,
     "server_sha256": "5ee4f542f628a14c644410b08c94ea42e772ef4d29fe92973636b6813d4eaffc",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -40,7 +40,7 @@
     "version": "1.21.5",
     "build": 114,
     "server_sha256": "2ae6ae22adf417699746e0f89fc2ef6cb6ee050a5f6608cee58f0535d60b509e",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -49,7 +49,7 @@
     "version": "1.21.6",
     "build": 48,
     "server_sha256": "35e2dfa66b3491b9d2f0bb033679fa5aca1e1fdf097e7a06a80ce8afeda5c214",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -58,7 +58,7 @@
     "version": "1.21.7",
     "build": 32,
     "server_sha256": "83838188699cb2837e55b890fb1a1d39ad0710285ed633fbf9fc14e9f47ce078",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -67,7 +67,7 @@
     "version": "1.21.8",
     "build": 60,
     "server_sha256": "8de7c52c3b02403503d16fac58003f1efef7dd7a0256786843927fa92ee57f1e",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -76,7 +76,7 @@
     "version": "1.21.9",
     "build": 59,
     "server_sha256": "aec002e77c7566e49494fdf05430b96078ffd1d7430e652d4f338fef951e7a10",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -85,7 +85,7 @@
     "version": "1.21.10",
     "build": 130,
     "server_sha256": "158703f75a26f842ea656b3dc6d75bf3d1ec176b97a2c36384d0b80b3871af53",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 49,
     "status": "PASS"
   },
@@ -94,7 +94,7 @@
     "version": "1.21.11",
     "build": 133,
     "server_sha256": "2b1e11c038d4ea44d7932c3bbd00c41b120f7e5b7824dd008fdc4dd18e5e8db1",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 49,
     "status": "PASS"
   },
@@ -130,7 +130,7 @@
     "version": "1.21.1",
     "build": "archived ver-1.21.1",
     "server_sha256": "62eafc48f918f9757e9a938d06c063c1a64afb0bc04a1712e86b5639b95330bc",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -139,7 +139,7 @@
     "version": "1.21.4",
     "build": 525,
     "server_sha256": "3e2d4036dae06c2aec79864bcd0b36f596488955e7615c0e338cde563fea6657",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -148,7 +148,7 @@
     "version": "1.21.5",
     "build": 68,
     "server_sha256": "1068584b1b566008bc1ccad9ba64ef4d2bdf09b5d28596ce8e961e14f4294455",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -157,7 +157,7 @@
     "version": "1.21.6",
     "build": 29,
     "server_sha256": "2eac0ac5866b9d09f87a9978ee86a70335d450f621c59c6c3f2e51f7af3c18fb",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -166,7 +166,7 @@
     "version": "1.21.7",
     "build": 53,
     "server_sha256": "16e5610ce9cb3c0e024def59991d04535dfe60759d9f2a525ac3b51837fbf089",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -175,7 +175,7 @@
     "version": "1.21.8",
     "build": 175,
     "server_sha256": "6b12678404efd09b353911df60a09724d4732a25725168e77b72e5d07a35378e",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 42,
     "status": "PASS"
   },
@@ -184,7 +184,7 @@
     "version": "1.21.11",
     "build": 188,
     "server_sha256": "a56cf0f2435825e82caf54a386f0bddc019a5b9c378b22c8dd618aee456e0232",
-    "plugin_sha256": "b989ef6aebcd0fb341a0090d2e778252ee3ef11d3d72f34d20aded9c6ff9fbea",
+    "plugin_sha256": "67db495c148fa0a8ea58539dca2808909e6053d45370c4799c6e29d7c334f237",
     "assertions": 49,
     "status": "PASS"
   },

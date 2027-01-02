@@ -1,0 +1,138 @@
+actor close => CLOSED
+actor join => accepted
+target close => CLOSED
+target join => accepted
+actor status => STATUS screen=class_412 players=none loaded=true noRender=false minimized=false gate=true cameraAge=3227058 pos=null targets=none hits=[] pulses=0 observed=5 effects=false standard=0 handCalls=16 patSounds=8 opt=true hand=true sound=true
+actor status => STATUS screen=class_412 players=none loaded=true noRender=false minimized=false gate=true cameraAge=3227359 pos=null targets=none hits=[] pulses=0 observed=5 effects=false standard=0 handCalls=16 patSounds=8 opt=true hand=true sound=true
+actor status => STATUS screen=class_412 players=none loaded=true noRender=false minimized=false gate=true cameraAge=3227659 pos=null targets=none hits=[] pulses=0 observed=5 effects=false standard=0 handCalls=16 patSounds=8 opt=true hand=true sound=true
+actor status => STATUS screen=class_3928 players=[QAActor:MALE] loaded=true noRender=false minimized=false gate=true cameraAge=70 pos=(0.5, 6.0, 0.5)/0.46250412/13.167502 targets=[QAActor:(0.5, 6.0, 0.5)] hits=[] pulses=0 observed=5 effects=true standard=0 handCalls=16 patSounds=8 opt=true hand=true sound=true
+target status => STATUS screen=class_3928 players=[QATarget:MALE, QAActor:MALE] loaded=true noRender=false minimized=false gate=true cameraAge=34 pos=(0.5, 6.0, 2.5)/-180.0/0.0 targets=[QATarget:(0.5, 6.0, 2.5), QAActor:(0.5, 6.0, 0.5)] hits=[] pulses=0 observed=5 effects=true standard=0 handCalls=20 patSounds=9 opt=true hand=true sound=true
+target male => FGM sent MALE
+actor status => STATUS screen=null players=[QAActor:MALE, QATarget:MALE] loaded=true noRender=false minimized=false gate=true cameraAge=96 pos=(0.5, 6.0, 0.5)/0.0/0.0 targets=[QAActor:(0.5, 6.0, 0.5), QATarget:(0.5, 6.0, 2.5)] hits=[] pulses=0 observed=5 effects=true standard=0 handCalls=16 patSounds=8 opt=true hand=true sound=true
+target female => FGM sent FEMALE
+actor status => STATUS screen=null players=[QAActor:MALE, QATarget:FEMALE] loaded=true noRender=false minimized=false gate=true cameraAge=98 pos=(0.5, 6.0, 0.5)/0.0/0.0 targets=[QAActor:(0.5, 6.0, 0.5), QATarget:(0.5, 6.0, 2.5)] hits=[4005d07f-aebe-3e33-995d-5bfe5d5ec7b5] pulses=0 observed=5 effects=true standard=0 handCalls=16 patSounds=8 opt=true hand=true sound=true
+actor aim QATarget 0 => AIM 0 yaw=-3.494463 pitch=12.78 position=( 1.171E-1 -4.359E-1  1.918E+0)
+actor watch actor-paper-left => WATCH actor-paper-left
+target watch target-paper-left => WATCH target-paper-left
+actor aim QATarget 0 => AIM 0 yaw=-3.489899 pitch=12.743837 position=( 1.171E-1 -4.352E-1  1.921E+0)
+actor pat => DIAG look=( 5.937E-2 -2.206E-1  9.736E-1) player=(0.059344690293073654, -0.22050417959690094, 0.9735789895057678)
+DIAG origin=(-3.732E-7  5.817E-1 -1.962E+0) dir=(-6.336E-2 -2.159E-1  1.043E+0) min=(-2.500E-1  0.000E+0  0.000E+0) max=( 0.000E+0  3.125E-1  1.875E-1) hit=true distance=( 1.882E+0  2.062E+0)
+DIAG origin=(-3.732E-7  5.817E-1 -1.962E+0) dir=(-6.336E-2 -2.159E-1  1.043E+0) min=( 0.000E+0  0.000E+0  0.000E+0) max=( 2.500E-1  3.125E-1  1.875E-1) hit=false distance=( 0.000E+0  0.000E+0)
+PAT target=class_745['QATarget'/2, l='ClientLevel', x=0.50, y=6.00, z=2.50]
+PAT pending=1 standard=0
+PAT_SOUND patpat:patpat count=9
+EFFECT_SEEN 6
+PULSE actor-paper-left side=false
+HAND_LIGHT 15728640 side=false
+RENDER_HAND_SUBMITTED actor-paper-left count=17
+WATCH actor-paper-left
+AIM 0 yaw=-3.489899 pitch=12.743837 position=( 1.171E-1 -4.352E-1  1.921E+0)
+DIAG look=( 5.937E-2 -2.206E-1  9.736E-1) player=(0.059344690293073654, -0.22050417959690094, 0.9735789895057678)
+DIAG origin=(-3.732E-7  5.817E-1 -1.962E+0) dir=(-6.336E-2 -2.159E-1  1.043E+0) min=(-2.500E-1  0.000E+0  0.000E+0) max=( 0.000E+0  3.125E-1  1.875E-1) hit=true distance=( 1.882E+0  2.062E+0)
+DIAG origin=(-3.732E-7  5.817E-1 -1.962E+0) dir=(-6.336E-2 -2.159E-1  1.043E+0) min=( 0.000E+0  0.000E+0  0.000E+0) max=( 2.500E-1  3.125E-1  1.875E-1) hit=false distance=( 0.000E+0  0.000E+0)
+PAT target=class_745['QATarget'/2, l='ClientLevel', x=0.50, y=6.00, z=2.50]
+PAT pending=1 standard=0
+PAT_SOUND patpat:patpat count=9
+EFFECT_SEEN 6
+PULSE actor-paper-left side=false
+HAND_LIGHT 15728640 side=false
+RENDER_HAND_SUBMITTED actor-paper-left count=17
+
+WATCH target-paper-left
+PAT_SOUND patpat:patpat count=10
+EFFECT_SEEN 6
+PULSE target-paper-left side=false
+HAND_LIGHT 15728640 side=false
+RENDER_HAND_SUBMITTED target-paper-left count=21
+SHOT target-paper-left
+
+actor aim QATarget 1 => AIM 1 yaw=3.4887776 pitch=12.737744 position=(-1.171E-1 -4.351E-1  1.921E+0)
+actor watch actor-paper-right => WATCH actor-paper-right
+target watch target-paper-right => WATCH target-paper-right
+actor aim QATarget 1 => AIM 1 yaw=3.4873347 pitch=12.729827 position=(-1.171E-1 -4.350E-1  1.922E+0)
+actor pat => DIAG look=(-5.933E-2 -2.204E-1  9.736E-1) player=(-0.05925391986966133, -0.22031714022159576, 0.9736211895942688)
+DIAG origin=(-3.732E-7  5.534E-1 -1.971E+0) dir=( 6.332E-2 -2.011E-1  1.046E+0) min=(-2.500E-1  0.000E+0  0.000E+0) max=( 0.000E+0  3.125E-1  1.875E-1) hit=false distance=( 0.000E+0  0.000E+0)
+DIAG origin=(-3.732E-7  5.534E-1 -1.971E+0) dir=( 6.332E-2 -2.011E-1  1.046E+0) min=( 0.000E+0  0.000E+0  0.000E+0) max=( 2.500E-1  3.125E-1  1.875E-1) hit=true distance=( 1.885E+0  2.064E+0)
+PAT target=class_745['QATarget'/2, l='ClientLevel', x=0.50, y=6.00, z=2.50]
+PAT pending=1 standard=0
+WATCH actor-paper-right
+AIM 1 yaw=3.4873347 pitch=12.729827 position=(-1.171E-1 -4.350E-1  1.922E+0)
+DIAG look=(-5.933E-2 -2.204E-1  9.736E-1) player=(-0.05925391986966133, -0.22031714022159576, 0.9736211895942688)
+DIAG origin=(-3.732E-7  5.534E-1 -1.971E+0) dir=( 6.332E-2 -2.011E-1  1.046E+0) min=(-2.500E-1  0.000E+0  0.000E+0) max=( 0.000E+0  3.125E-1  1.875E-1) hit=false distance=( 0.000E+0  0.000E+0)
+DIAG origin=(-3.732E-7  5.534E-1 -1.971E+0) dir=( 6.332E-2 -2.011E-1  1.046E+0) min=( 0.000E+0  0.000E+0  0.000E+0) max=( 2.500E-1  3.125E-1  1.875E-1) hit=true distance=( 1.885E+0  2.064E+0)
+PAT target=class_745['QATarget'/2, l='ClientLevel', x=0.50, y=6.00, z=2.50]
+PAT pending=1 standard=0
+PAT_SOUND patpat:patpat count=10
+EFFECT_SEEN 7
+PULSE actor-paper-right side=true
+HAND_LIGHT 15728640 side=true
+RENDER_HAND_SUBMITTED actor-paper-right count=21
+SHOT actor-paper-right
+
+WATCH target-paper-right
+PAT_SOUND patpat:patpat count=11
+EFFECT_SEEN 7
+PULSE target-paper-right side=true
+HAND_LIGHT 15728640 side=true
+RENDER_HAND_SUBMITTED target-paper-right count=25
+SHOT target-paper-right
+SHOT rendered-target-paper-right
+
+target settings => SETTINGS
+target toggle 0 => TOGGLE 0 allowed=false sound=true hand=true
+target close => CLOSED
+target status => STATUS screen=null players=[QATarget:FEMALE, QAActor:MALE] loaded=true noRender=false minimized=false gate=true cameraAge=97 pos=(0.5, 6.0, 2.5)/-180.0/0.0 targets=[QATarget:(0.5, 6.0, 2.5), QAActor:(0.5, 6.0, 0.5)] hits=[4005d07f-aebe-3e33-995d-5bfe5d5ec7b5] pulses=0 observed=7 effects=true standard=0 handCalls=28 patSounds=11 opt=false hand=true sound=true
+actor aim QATarget 0 => AIM 0 yaw=-3.491068 pitch=12.750087 position=( 1.171E-1 -4.353E-1  1.920E+0)
+actor watch-normal paper-opt-out => WATCH_NORMAL paper-opt-out
+actor pat => DIAG look=( 5.939E-2 -2.207E-1  9.735E-1) player=(0.05934211611747742, -0.22069120407104492, 0.9735367298126221)
+DIAG origin=(-3.732E-7  5.722E-1 -1.965E+0) dir=(-6.338E-2 -2.107E-1  1.044E+0) min=(-2.500E-1  0.000E+0  0.000E+0) max=( 0.000E+0  3.125E-1  1.875E-1) hit=true distance=( 1.883E+0  2.062E+0)
+DIAG origin=(-3.732E-7  5.722E-1 -1.965E+0) dir=(-6.338E-2 -2.107E-1  1.044E+0) min=( 0.000E+0  0.000E+0  0.000E+0) max=( 2.500E-1  3.125E-1  1.875E-1) hit=false distance=( 0.000E+0  0.000E+0)
+PAT target=class_745['QATarget'/2, l='ClientLevel', x=0.50, y=6.00, z=2.50]
+PAT pending=1 standard=0
+WATCH_NORMAL paper-opt-out
+DIAG look=( 5.939E-2 -2.207E-1  9.735E-1) player=(0.05934211611747742, -0.22069120407104492, 0.9735367298126221)
+DIAG origin=(-3.732E-7  5.722E-1 -1.965E+0) dir=(-6.338E-2 -2.107E-1  1.044E+0) min=(-2.500E-1  0.000E+0  0.000E+0) max=( 0.000E+0  3.125E-1  1.875E-1) hit=true distance=( 1.883E+0  2.062E+0)
+DIAG origin=(-3.732E-7  5.722E-1 -1.965E+0) dir=(-6.338E-2 -2.107E-1  1.044E+0) min=( 0.000E+0  0.000E+0  0.000E+0) max=( 2.500E-1  3.125E-1  1.875E-1) hit=false distance=( 0.000E+0  0.000E+0)
+PAT target=class_745['QATarget'/2, l='ClientLevel', x=0.50, y=6.00, z=2.50]
+PAT pending=1 standard=0
+
+target status => STATUS screen=null players=[QATarget:FEMALE, QAActor:MALE] loaded=true noRender=false minimized=false gate=true cameraAge=98 pos=(0.5, 6.0, 2.5)/-180.0/0.0 targets=[QATarget:(0.5, 6.0, 2.5), QAActor:(0.5, 6.0, 0.5)] hits=[4005d07f-aebe-3e33-995d-5bfe5d5ec7b5] pulses=0 observed=7 effects=true standard=0 handCalls=28 patSounds=11 opt=false hand=true sound=true
+target settings => SETTINGS
+target toggle 0 => TOGGLE 0 allowed=true sound=true hand=true
+target close => CLOSED
+actor aim QATarget 1 => AIM 1 yaw=3.488354 pitch=12.735429 position=(-1.171E-1 -4.351E-1  1.921E+0)
+actor watch actor-paper-restored => WATCH actor-paper-restored
+target watch target-paper-restored => WATCH target-paper-restored
+actor aim QATarget 1 => AIM 1 yaw=3.490453 pitch=12.746793 position=(-1.171E-1 -4.352E-1  1.920E+0)
+actor pat => DIAG look=(-5.938E-2 -2.206E-1  9.735E-1) player=(-0.059343405067920685, -0.22059768438339233, 0.9735521674156189)
+DIAG origin=(-3.732E-7  5.827E-1 -1.962E+0) dir=( 6.337E-2 -2.164E-1  1.043E+0) min=(-2.500E-1  0.000E+0  0.000E+0) max=( 0.000E+0  3.125E-1  1.875E-1) hit=false distance=( 0.000E+0  0.000E+0)
+DIAG origin=(-3.732E-7  5.827E-1 -1.962E+0) dir=( 6.337E-2 -2.164E-1  1.043E+0) min=( 0.000E+0  0.000E+0  0.000E+0) max=( 2.500E-1  3.125E-1  1.875E-1) hit=true distance=( 1.882E+0  2.062E+0)
+PAT target=class_745['QATarget'/2, l='ClientLevel', x=0.50, y=6.00, z=2.50]
+PAT pending=1 standard=0
+PAT_SOUND patpat:patpat count=12
+EFFECT_SEEN 8
+PULSE actor-paper-restored side=true
+HAND_LIGHT 15728640 side=true
+RENDER_HAND_SUBMITTED actor-paper-restored count=25
+WATCH actor-paper-restored
+AIM 1 yaw=3.490453 pitch=12.746793 position=(-1.171E-1 -4.352E-1  1.920E+0)
+DIAG look=(-5.938E-2 -2.206E-1  9.735E-1) player=(-0.059343405067920685, -0.22059768438339233, 0.9735521674156189)
+DIAG origin=(-3.732E-7  5.827E-1 -1.962E+0) dir=( 6.337E-2 -2.164E-1  1.043E+0) min=(-2.500E-1  0.000E+0  0.000E+0) max=( 0.000E+0  3.125E-1  1.875E-1) hit=false distance=( 0.000E+0  0.000E+0)
+DIAG origin=(-3.732E-7  5.827E-1 -1.962E+0) dir=( 6.337E-2 -2.164E-1  1.043E+0) min=( 0.000E+0  0.000E+0  0.000E+0) max=( 2.500E-1  3.125E-1  1.875E-1) hit=true distance=( 1.882E+0  2.062E+0)
+PAT target=class_745['QATarget'/2, l='ClientLevel', x=0.50, y=6.00, z=2.50]
+PAT pending=1 standard=0
+PAT_SOUND patpat:patpat count=12
+EFFECT_SEEN 8
+PULSE actor-paper-restored side=true
+HAND_LIGHT 15728640 side=true
+RENDER_HAND_SUBMITTED actor-paper-restored count=25
+
+WATCH target-paper-restored
+PAT_SOUND patpat:patpat count=12
+EFFECT_SEEN 8
+PULSE target-paper-restored side=true
+HAND_LIGHT 15728640 side=true
+RENDER_HAND_SUBMITTED target-paper-restored count=29
+SHOT target-paper-restored
+
+PASS real GUI Paper1.21.10 FGM model sync, two targeted sides, optout and re-enable
